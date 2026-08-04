@@ -1,0 +1,63 @@
+# ─────────────────────────────────────────────
+# 편안한 심리상담센터 robots.txt
+#
+# ★ 아래 comfortpsy.com 을 실제 도메인으로 바꾸세요 (맨 아래 Sitemap 줄)
+#
+# 이 파일의 목적: AI 답변엔진과 검색엔진이 사이트를 읽도록 허용하는 것.
+# 네이버 블로그는 이 봇들을 차단하고 있어 AI 검색에 인용되지 않습니다.
+# ─────────────────────────────────────────────
+
+# ── 검색엔진 ──
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Daumoa
+Allow: /
+
+# ── AI 검색·인용 봇 (인용에 직결되는 핵심) ──
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# ── AI 학습 봇 ──
+# 학습에 쓰이는 것을 원치 않으시면 아래 세 항목의
+# Allow: / 를 Disallow: / 로 바꾸세요.
+# 단, 차단해도 위 검색·인용 봇에는 영향이 없습니다.
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# ── 그 외 모든 봇 ──
+User-agent: *
+Allow: /
+
+# ── 사이트맵 위치 ──
+Sitemap: https://comfortpsy.com/sitemap.xml

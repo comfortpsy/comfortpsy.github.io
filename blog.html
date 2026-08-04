@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<!--
+  ────────────────────────────────────────────────────────────
+  마음건강 정보 (글 목록)
+  ────────────────────────────────────────────────────────────
+  ★ 글을 새로 올릴 때마다 해야 할 일 3가지
+    ① post-template.html 을 복사해 새 글 파일 만들기
+    ② 이 파일에 <article class="post"> 블록을 복사해 맨 위에 추가
+    ③ sitemap.xml 에 새 글 주소 추가
+  ────────────────────────────────────────────────────────────
+-->
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>마음건강 정보 — 편안한 심리상담센터</title>
+<meta name="description" content="불안, 우울, 대인관계, 심리검사 등 마음건강에 대한 정보를 임상심리전문가가 직접 씁니다. 편안한 심리상담센터(수원 광교)에서 전해드리는 심리학 이야기입니다." />
+<link rel="canonical" href="https://comfortpsy.com/blog.html" />
+
+<meta property="og:type" content="website" />
+<meta property="og:title" content="마음건강 정보 — 편안한 심리상담센터" />
+<meta property="og:description" content="임상심리전문가가 직접 쓰는 마음건강 이야기." />
+<meta property="og:url" content="https://comfortpsy.com/blog.html" />
+<meta property="og:locale" content="ko_KR" />
+
+<link rel="icon" type="image/png" href="favicon.png" />
+<link rel="apple-touch-icon" href="favicon.png" />
+<meta name="theme-color" content="#0590D1" />
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+
+<style>
+  :root{
+    --paper:#F5F7F8; --card:#FFFFFF; --ink:#2F3437; --ink-soft:#716A66;
+    --pine:#2A5F7F; --pine-deep:#1D485F; --sage:#8FB2C6; --sage-tint:#DAE6EC;
+    --sage-wash:#EDF3F6; --honey:#DFA63A; --line:#DEE5E9;
+    --shadow:0 1px 2px rgba(47,52,55,.04), 0 12px 32px rgba(47,52,55,.06);
+    --radius:18px; --maxw:1120px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Malgun Gothic",sans-serif;
+    line-height:1.85; -webkit-font-smoothing:antialiased; letter-spacing:-.01em;
+    /* 한글 줄바꿈
+       1) keep-all  : 글자 단위로 쪼개지지 않게 (모든 브라우저)
+       2) auto-phrase: 의미 구절 단위로 끊기게 (지원 브라우저에서만 적용,
+                       미지원 브라우저는 위 keep-all 이 그대로 유지됨)         */
+    word-break:keep-all;
+    word-break:auto-phrase;
+    overflow-wrap:break-word;
+  }
+  h1,h2,h3{font-family:"Pretendard Variable",Pretendard,sans-serif; font-weight:750; line-height:1.4; letter-spacing:-.01em; margin:0; text-wrap:balance;}
+  p{margin:0; text-wrap:pretty;}
+  a{color:inherit; text-decoration:none;}
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 24px;}
+  :focus-visible{outline:2.5px solid var(--honey); outline-offset:3px; border-radius:4px;}
+  .skip{position:absolute; left:-9999px; top:0; background:var(--pine); color:#fff; padding:12px 18px; z-index:100; border-radius:0 0 8px 0;}
+  .skip:focus{left:0;}
+
+  header{position:sticky; top:0; z-index:50; background:rgba(245,247,248,.86);
+    backdrop-filter:saturate(140%) blur(12px); -webkit-backdrop-filter:saturate(140%) blur(12px);
+    border-bottom:1px solid var(--line);}
+  .nav{display:flex; align-items:center; justify-content:space-between; height:72px;}
+  .brand{display:flex; align-items:center;}
+  .brand img{height:36px; width:auto; display:block;}
+  .nav-links{display:flex; gap:22px; align-items:center;}
+  .nav-links a{font-size:.94rem; color:var(--ink-soft); font-weight:500; transition:color .15s; white-space:nowrap;}
+  .nav-links a:hover, .nav-links a[aria-current]{color:var(--pine);}
+  .nav-cta{display:flex; align-items:center; gap:14px;}
+  .nav-tel{font-weight:600; color:var(--pine); font-size:.98rem; white-space:nowrap;}
+  .menu-btn{display:none; background:none; border:0; cursor:pointer; padding:8px; color:var(--pine);}
+  .menu-btn svg{width:26px; height:26px;}
+
+  .btn{display:inline-flex; align-items:center; gap:.55em;
+    font-family:inherit; font-weight:600; font-size:1rem;
+    padding:.85em 1.5em; border-radius:100px; border:1.5px solid transparent;
+    cursor:pointer; transition:transform .18s ease, background .18s ease, box-shadow .18s ease; white-space:nowrap;}
+  .btn-primary{background:var(--pine); color:#fff;}
+  .btn-primary:hover{background:var(--pine-deep); transform:translateY(-2px); box-shadow:0 10px 22px rgba(42,95,127,.26);}
+  .btn-ghost{background:transparent; color:var(--pine); border-color:var(--sage);}
+  .btn-ghost:hover{background:var(--sage-wash); transform:translateY(-2px);}
+  .btn svg{width:1.05em; height:1.05em;}
+
+  .pagehead{padding:64px 0 44px; border-bottom:1px solid var(--line);}
+  .crumb{font-size:.88rem; color:var(--ink-soft); margin-bottom:20px;}
+  .crumb a:hover{color:var(--pine);}
+  .crumb span{opacity:.5; margin:0 .5em;}
+  .pagehead h1{font-size:clamp(2.1rem,4.6vw,3.1rem); color:var(--ink);}
+  .pagehead .sub{margin-top:20px; color:var(--ink-soft); font-size:1.08rem; max-width:54ch; text-wrap:balance;}
+
+  /* ── 주제 필터 ── */
+  .topics{padding:36px 0 0; display:flex; flex-wrap:wrap; gap:10px;}
+  .topic{
+    font-size:.92rem; color:var(--ink-soft); background:var(--card);
+    border:1px solid var(--line); padding:.5em 1.1em; border-radius:100px;
+    cursor:pointer; font-family:inherit; transition:all .16s;
+  }
+  .topic:hover{border-color:var(--sage); color:var(--pine);}
+  .topic[aria-pressed="true"]{background:var(--pine); color:#fff; border-color:var(--pine);}
+
+  /* ── 글 목록 ── */
+  .posts{padding:40px 0 20px;}
+  .post{
+    display:grid; grid-template-columns:150px 1fr; gap:34px; align-items:start;
+    padding:34px 0; border-bottom:1px solid var(--line);
+  }
+  .post:first-child{padding-top:0;}
+  .post-date{font-size:.92rem; color:var(--sage); font-weight:600; padding-top:.35em;}
+  .post h2{font-size:1.44rem; color:var(--ink); margin-bottom:12px; transition:color .16s;}
+  .post a.title:hover h2{color:var(--pine);}
+  .post .excerpt{color:var(--ink-soft); font-size:1.03rem; text-wrap:balance;}
+  .post .meta{margin-top:16px; display:flex; flex-wrap:wrap; gap:8px; align-items:center;}
+  .tag{font-size:.85rem; color:var(--pine); background:var(--sage-wash); padding:.32em .8em; border-radius:100px; font-weight:500;}
+  .by{font-size:.9rem; color:var(--ink-soft); margin-left:6px;}
+  .sample{
+    background:#FFF8EC; border:1px dashed #E8D4AE; border-radius:12px;
+    padding:14px 18px; margin-bottom:28px; font-size:.92rem; color:#7A5A22; line-height:1.7;
+  }
+  .sample strong{color:#5E4416;}
+
+  .empty{
+    text-align:center; padding:64px 24px; color:var(--ink-soft);
+    background:var(--sage-wash); border-radius:var(--radius);
+  }
+
+  /* ── 네이버 안내 ── */
+  .naver{padding:40px 0 84px;}
+  .naver-inner{
+    background:var(--sage-wash); border-radius:24px; padding:38px 42px;
+    display:flex; flex-wrap:wrap; gap:22px; align-items:center; justify-content:space-between;
+  }
+  .naver-inner h3{font-size:1.2rem; color:var(--pine); margin-bottom:8px;}
+  .naver-inner p{color:var(--ink-soft); font-size:1rem;}
+
+  .cta-band{padding:0 0 84px;}
+  .cta-inner{background:var(--pine); border-radius:28px; padding:58px 44px; text-align:center; color:#fff; position:relative; overflow:hidden;}
+  .cta-inner::before{content:""; position:absolute; width:340px; height:340px; border-radius:50%;
+    background:radial-gradient(circle,rgba(143,178,198,.4),transparent 70%); top:-120px; left:-80px;}
+  .cta-inner > *{position:relative;}
+  .cta-inner h2{font-size:clamp(1.55rem,3.1vw,2.1rem); color:#fff; margin-bottom:16px;}
+  .cta-inner p{color:#C4D6E0; max-width:42ch; margin:0 auto 30px; font-size:1.05rem; text-wrap:balance;}
+  .cta-row{display:flex; flex-wrap:wrap; gap:14px; justify-content:center;}
+  .cta-inner .btn-ghost{color:#fff; border-color:rgba(255,255,255,.5);}
+  .cta-inner .btn-ghost:hover{background:rgba(255,255,255,.12);}
+  .cta-inner .btn-primary{background:#fff; color:var(--pine);}
+  .cta-inner .btn-primary:hover{background:#EAF1F5;}
+
+  footer{padding:52px 0 40px; border-top:1px solid var(--line);}
+  .foot-grid{display:flex; justify-content:space-between; flex-wrap:wrap; gap:28px;}
+  .foot-logo{height:40px; width:auto; display:block; margin-bottom:18px;}
+  .foot-meta{color:var(--ink-soft); font-size:.92rem; line-height:1.9;}
+  .foot-links{display:flex; gap:22px; font-size:.92rem; color:var(--ink-soft); flex-wrap:wrap;}
+  .foot-links a:hover{color:var(--pine);}
+  .copyright{margin-top:32px; padding-top:22px; border-top:1px solid var(--line); font-size:.86rem; color:var(--ink-soft);}
+
+  .reveal{opacity:0; transform:translateY(16px); transition:opacity .7s ease, transform .7s ease;}
+  .reveal.in{opacity:1; transform:none;}
+
+  @media (max-width:900px){
+    .post{grid-template-columns:1fr; gap:10px;}
+    .post-date{padding-top:0;}
+    .naver-inner{flex-direction:column; align-items:flex-start;}
+  }
+  @media (max-width:760px){
+    .nav-links{display:none;}
+    .nav-cta .btn-ghost{display:none;}
+    .menu-btn{display:block;}
+    .nav-links.open{display:flex; flex-direction:column; position:absolute; top:72px; left:0; right:0;
+      background:var(--paper); border-bottom:1px solid var(--line); padding:18px 24px; gap:18px;}
+    .pagehead{padding:44px 0 32px;}
+    .cta-inner{padding:44px 24px;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none !important; transition:none !important; scroll-behavior:auto !important;}
+    .reveal{opacity:1; transform:none;}
+  }
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header>
+  <div class="wrap nav">
+    <a href="index.html" class="brand" aria-label="편안한 심리상담센터 홈으로">
+      <img src="data:image/png;base64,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" alt="편안한 심리상담센터" width="406" height="120" />
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html#about">센터 소개</a>
+      <a href="index.html#services">상담 분야</a>
+      <a href="therapists.html">상담진</a>
+      <a href="blog.html" aria-current="page">마음건강 정보</a>
+      <a href="faq.html">자주 묻는 질문</a>
+      <a href="index.html#visit">오시는 길</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="nav-tel" href="tel:010-5799-1312">010-5799-1312</a>
+      <a class="btn btn-primary" href="https://m.place.naver.com/place/1544940439/ticket" target="_blank" rel="noopener">네이버 예약</a>
+      <button class="menu-btn" id="menuBtn" aria-label="메뉴 열기" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="pagehead">
+  <div class="wrap">
+    <nav class="crumb" aria-label="현재 위치">
+      <a href="index.html">홈</a><span>/</span>마음건강 정보
+    </nav>
+    <h1>마음건강 정보</h1>
+    <p class="sub">불안과 우울, 관계의 어려움, 심리검사에 이르기까지. 상담실에서 자주 마주하는 이야기들을 임상심리전문가가 직접 정리해 전해드립니다.</p>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- ── 주제 필터 (글이 많아지면 유용합니다) ── -->
+  <div class="wrap">
+    <div class="topics" role="group" aria-label="주제별 보기">
+      <button class="topic" aria-pressed="true" data-topic="all">전체</button>
+      <button class="topic" aria-pressed="false" data-topic="불안">불안</button>
+      <button class="topic" aria-pressed="false" data-topic="우울">우울</button>
+      <button class="topic" aria-pressed="false" data-topic="관계">관계</button>
+      <button class="topic" aria-pressed="false" data-topic="심리검사">심리검사</button>
+      <button class="topic" aria-pressed="false" data-topic="상담이야기">상담 이야기</button>
+    </div>
+  </div>
+
+  <!-- ══════════ 글 목록 ══════════ -->
+  <section class="posts">
+    <div class="wrap">
+
+      <!-- ══════════════════════════════════════════════════════════
+           첫 글을 올릴 때 할 일
+           ① 아래 .empty 블록을 지운다
+           ② 그 자리에 아래 주석 안의 "글 카드 견본"을 풀어서 채운다
+           ③ 맨 아래 JSON-LD 의 blogPost 배열에도 추가한다
+           ══════════════════════════════════════════════════════════ -->
+
+      <div class="empty">
+        <p style="font-family:'Pretendard Variable',Pretendard,sans-serif;font-size:1.25rem;color:var(--pine);margin-bottom:12px;">첫 글을 준비하고 있습니다</p>
+        <p>마음건강에 대한 이야기를 곧 올릴 예정입니다.<br>그동안 궁금한 점은 자주 묻는 질문에서 확인하시거나 편하게 문의해 주세요.</p>
+        <p style="margin-top:24px;"><a class="btn btn-ghost" href="faq.html">자주 묻는 질문 보기</a></p>
+      </div>
+
+      <!-- ▼▼▼ 글 카드 견본 — 첫 글을 올릴 때 이 주석을 풀어 쓰세요 ▼▼▼
+
+      <article class="post reveal" data-topic="불안">
+        <div class="post-date"><time datetime="2026-08-04">2026년 8월 4일</time></div>
+        <div>
+          <a class="title" href="post-파일이름.html">
+            <h2>글 제목</h2>
+          </a>
+          <p class="excerpt">두세 줄 요약</p>
+          <div class="meta">
+            <span class="tag">주제</span>
+            <span class="by">이혜영 원장</span>
+          </div>
+        </div>
+      </article>
+
+      ▲▲▲ 여기까지가 글 카드 하나 ▲▲▲ -->
+
+    </div>
+  </section>
+
+  <!-- ══════════ 네이버 블로그 안내 ══════════ -->
+  <section class="naver">
+    <div class="wrap">
+      <div class="naver-inner reveal">
+        <div>
+          <h3>네이버 블로그에서도 만나실 수 있습니다</h3>
+          <p>일상적인 소식과 짧은 이야기는 네이버 블로그에도 함께 올리고 있습니다.</p>
+        </div>
+        <a class="btn btn-ghost" href="https://blog.naver.com/comfortpsy" target="_blank" rel="noopener">네이버 블로그 가기</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap">
+      <div class="cta-inner reveal">
+        <h2>상담을 고민하고 계신가요</h2>
+        <p>글을 읽다 마음이 움직이셨다면, 편하게 연락 주셔도 괜찮습니다.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://m.place.naver.com/place/1544940439/ticket" target="_blank" rel="noopener">네이버 예약하기</a>
+          <a class="btn btn-ghost" href="faq.html">자주 묻는 질문 보기</a>
+          <a class="btn btn-ghost" href="tel:010-5799-1312">전화 · 문자 010-5799-1312</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <img class="foot-logo" src="data:image/png;base64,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" alt="편안한 심리상담센터" width="325" height="96" />
+      <div class="foot-meta">
+        경기도 수원시 영통구 도청로18번길 26<br>힐스테이트광교중앙역 312호<br>
+        전화·문자 010-5799-1312<br>
+        사업자등록번호 633-06-02154
+      </div>
+    </div>
+    <div class="foot-links">
+      <a href="index.html#about">센터 소개</a>
+      <a href="therapists.html">상담진 소개</a>
+      <a href="blog.html">마음건강 정보</a>
+      <a href="faq.html">자주 묻는 질문</a>
+      <a href="index.html#visit">오시는 길</a>
+      <a href="https://blog.naver.com/comfortpsy" target="_blank" rel="noopener">네이버 블로그</a>
+    </div>
+  </div>
+  <div class="wrap copyright">© 2026 편안한 심리상담센터. All rights reserved.</div>
+</footer>
+
+<script>
+  const menuBtn=document.getElementById('menuBtn');
+  const navLinks=document.getElementById('navLinks');
+  menuBtn.addEventListener('click',()=>{
+    const open=navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open?'true':'false');
+  });
+  navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+    navLinks.classList.remove('open'); menuBtn.setAttribute('aria-expanded','false');
+  }));
+
+  // 주제 필터
+  const topics=document.querySelectorAll('.topic');
+  const posts=document.querySelectorAll('.post');
+  topics.forEach(btn=>btn.addEventListener('click',()=>{
+    topics.forEach(b=>b.setAttribute('aria-pressed','false'));
+    btn.setAttribute('aria-pressed','true');
+    const t=btn.dataset.topic;
+    posts.forEach(p=>{
+      p.style.display = (t==='all' || p.dataset.topic===t) ? '' : 'none';
+    });
+  }));
+
+  const io=new IntersectionObserver(es=>{
+    es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  },{threshold:0.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+
+<!-- ══════════════════════════════════════════════════════════
+     구조화 데이터 (JSON-LD)
+     ★ 글을 추가하면 blogPost 배열에도 항목을 추가하세요.
+     ══════════════════════════════════════════════════════════ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Blog",
+      "@id": "https://comfortpsy.com/blog.html",
+      "url": "https://comfortpsy.com/blog.html",
+      "name": "마음건강 정보 — 편안한 심리상담센터",
+      "description": "불안, 우울, 관계의 어려움, 심리검사 등 마음건강에 대한 정보를 임상심리전문가가 직접 씁니다.",
+      "inLanguage": "ko-KR",
+      "publisher": { "@id": "https://comfortpsy.com/#organization" },
+      "sameAs": ["https://blog.naver.com/comfortpsy"],
+      "blogPost": []
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://comfortpsy.com/" },
+        { "@type": "ListItem", "position": 2, "name": "마음건강 정보", "item": "https://comfortpsy.com/blog.html" }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>

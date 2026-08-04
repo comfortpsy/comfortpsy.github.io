@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<!--
+  ────────────────────────────────────────────────────────────
+  상담사 소개 (이승민 원장) — 바꿔 넣어야 할 곳
+  ────────────────────────────────────────────────────────────
+  · 편안한 심리상담센터        →  실제 센터명 (JSON-LD 안에도 있음)
+  · https://comfortpsy.com       →  실제 도메인 (JSON-LD의 url, @id)
+  · 사진 영역                  →  실제 사진으로 교체하거나 삭제
+  · 주소 / 사업자등록번호       →  실제 정보
+  ────────────────────────────────────────────────────────────
+  ※ 본문은 이승민 원장님 확인본(docx) 기준으로 반영되었습니다.
+  ★ 남은 확인 항목: 상담심리사 급수(1급/2급) 표기
+  ────────────────────────────────────────────────────────────
+-->
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>상담사 소개 — 이승민 원장 | 편안한 심리상담센터</title>
+<meta name="description" content="한국상담심리학회 상담심리사 이승민 원장입니다. 정신역동적 접근을 기반으로 한 절충적 상담을 진행하며, 성인·청소년·대학생 상담과 커플상담, 유학생·외국인 상담을 제공합니다. English-speaking counseling available in Korea." />
+<link rel="canonical" href="https://comfortpsy.com/therapist-lee-seungmin.html" />
+
+<meta property="og:type" content="profile" />
+<meta property="og:title" content="상담사 소개 — 이승민 원장 | 편안한 심리상담센터" />
+<meta property="og:description" content="한국어·영어 상담이 모두 가능한 상담심리사입니다." />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:locale:alternate" content="en_US" />
+
+<link rel="icon" type="image/png" href="favicon.png" />
+<link rel="apple-touch-icon" href="favicon.png" />
+<meta name="theme-color" content="#0590D1" />
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+
+<style>
+  :root{
+    --paper:#F5F7F8;
+    --card:#FFFFFF;
+    --ink:#2F3437;
+    --ink-soft:#716A66;
+    --pine:#2A5F7F;
+    --pine-deep:#1D485F;
+    --sage:#8FB2C6;
+    --sage-tint:#DAE6EC;
+    --sage-wash:#EDF3F6;
+    --honey:#DFA63A;
+    --line:#DEE5E9;
+    --shadow:0 1px 2px rgba(47,52,55,.04), 0 12px 32px rgba(47,52,55,.06);
+    --radius:18px;
+    --maxw:1120px;
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Malgun Gothic",sans-serif;
+    line-height:1.85; -webkit-font-smoothing:antialiased; letter-spacing:-.01em;
+  
+    /* 한글 줄바꿈
+       1) keep-all  : 글자 단위로 쪼개지지 않게 (모든 브라우저)
+       2) auto-phrase: 의미 구절 단위로 끊기게 (지원 브라우저에서만 적용,
+                       미지원 브라우저는 위 keep-all 이 그대로 유지됨)         */
+    word-break:keep-all;
+    word-break:auto-phrase;
+    overflow-wrap:break-word;
+  }
+  h1,h2,h3{font-family:"Pretendard Variable",Pretendard,sans-serif; font-weight:750; line-height:1.4; letter-spacing:-.01em; margin:0; text-wrap:balance;}
+  p{margin:0; text-wrap:pretty;}
+  a{color:inherit; text-decoration:none;}
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 24px;}
+  :focus-visible{outline:2.5px solid var(--honey); outline-offset:3px; border-radius:4px;}
+  .skip{position:absolute; left:-9999px; top:0; background:var(--pine); color:#fff; padding:12px 18px; z-index:100; border-radius:0 0 8px 0;}
+  .skip:focus{left:0;}
+
+  /* ── header ── */
+  header{
+    position:sticky; top:0; z-index:50;
+    background:rgba(245,247,248,.86);
+    backdrop-filter:saturate(140%) blur(12px);
+    -webkit-backdrop-filter:saturate(140%) blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex; align-items:center; justify-content:space-between; height:72px;}
+  .brand{display:flex; align-items:center;}
+  .brand img{height:36px; width:auto; display:block;}
+  .nav-links{display:flex; gap:22px; align-items:center;}
+  .nav-links a{font-size:.94rem; white-space:nowrap; color:var(--ink-soft); font-weight:500; transition:color .15s;}
+  .nav-links a:hover, .nav-links a[aria-current]{color:var(--pine);}
+  .nav-cta{display:flex; align-items:center; gap:14px;}
+  .nav-tel{font-weight:600; color:var(--pine); font-size:.98rem; white-space:nowrap;}
+  .menu-btn{display:none; background:none; border:0; cursor:pointer; padding:8px; color:var(--pine);}
+  .menu-btn svg{width:26px; height:26px;}
+
+  .btn{
+    display:inline-flex; align-items:center; gap:.55em;
+    font-family:inherit; font-weight:600; font-size:1rem;
+    padding:.85em 1.5em; border-radius:100px; border:1.5px solid transparent;
+    cursor:pointer; transition:transform .18s ease, background .18s ease, box-shadow .18s ease;
+    white-space:nowrap;
+  }
+  .btn-primary{background:var(--pine); color:#fff;}
+  .btn-primary:hover{background:var(--pine-deep); transform:translateY(-2px); box-shadow:0 10px 22px rgba(42,95,127,.26);}
+  .btn-ghost{background:transparent; color:var(--pine); border-color:var(--sage);}
+  .btn-ghost:hover{background:var(--sage-wash); transform:translateY(-2px);}
+  .btn svg{width:1.05em; height:1.05em;}
+
+  /* ── intro ── */
+  .intro{padding:60px 0 72px;}
+  .crumb{font-size:.88rem; color:var(--ink-soft); margin-bottom:26px;}
+  .crumb a:hover{color:var(--pine);}
+  .crumb span{opacity:.5; margin:0 .5em;}
+  .intro-grid{display:grid; grid-template-columns:280px 1fr; gap:56px; align-items:center;}
+  .portrait{
+    width:280px; height:346px; border-radius:20px; overflow:hidden;
+    background:linear-gradient(158deg,var(--sage-tint),var(--sage-wash));
+    display:grid; place-items:center; text-align:center; color:var(--sage);
+    font-size:.86rem; line-height:1.6; padding:20px; box-shadow:var(--shadow);
+  }
+  .portrait svg{width:56px; height:56px; margin-bottom:10px;}
+  .eyebrow{
+    display:inline-block; font-size:.82rem; font-weight:600; letter-spacing:.04em;
+    color:var(--pine); background:var(--sage-tint); padding:.45em 1em; border-radius:100px; margin-bottom:20px;
+  }
+  .intro h1{font-size:clamp(2.2rem,4.8vw,3.2rem); color:var(--ink);}
+  .intro h1 .sm{font-size:.44em; font-family:inherit; font-weight:500; color:var(--ink-soft); margin-left:.6em; letter-spacing:-.01em;}
+  .creds{margin-top:26px; display:flex; flex-direction:column; gap:11px;}
+  .cred-item{display:flex; gap:12px; align-items:flex-start; font-size:1.04rem; color:var(--ink);}
+  .cred-item svg{width:19px; height:19px; flex:none; color:var(--pine); margin-top:.42em;}
+  .langbar{
+    margin-top:24px; display:inline-flex; align-items:center; gap:10px;
+    background:var(--card); border:1px solid var(--line); border-radius:100px;
+    padding:.5em 1.1em; font-size:.94rem; color:var(--pine); font-weight:600; box-shadow:var(--shadow);
+  }
+  .langbar svg{width:17px; height:17px; color:var(--honey);}
+  .intro-note{margin-top:22px; color:var(--ink-soft); font-size:1rem; max-width:52ch; text-wrap:balance;}
+
+  /* ── letter ── */
+  .letter{background:var(--sage-wash); padding:84px 0;}
+  .letter-inner{max-width:640px; margin:0 auto;}
+  .letter .kicker{font-size:.82rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--sage); margin-bottom:16px;}
+  .letter h2{font-size:clamp(1.6rem,3.2vw,2.15rem); color:var(--pine); margin-bottom:34px;}
+  .letter p{font-family:"Pretendard Variable",Pretendard,sans-serif; font-size:1.14rem; line-height:2.05; color:var(--ink);}
+  .letter p + p{margin-top:26px;}
+  .pull{
+    margin:34px 0; padding:26px 30px; background:var(--card); border-left:4px solid var(--honey);
+    border-radius:0 12px 12px 0; box-shadow:var(--shadow);
+    font-family:"Pretendard Variable",Pretendard,sans-serif; font-size:1.16rem; line-height:1.85; color:var(--pine);
+  }
+  .letter .sign{
+    margin-top:40px; padding-top:26px; border-top:1px solid var(--sage-tint);
+    font-family:"Pretendard Variable",Pretendard,sans-serif; font-size:1.06rem; color:var(--pine); text-align:right;
+  }
+
+  /* ── sections ── */
+  .section{padding:84px 0;}
+  .section-head{max-width:640px; margin-bottom:46px;}
+  .kicker{font-size:.82rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--sage); margin-bottom:14px;}
+  .section-head h2{font-size:clamp(1.6rem,3.2vw,2.2rem); color:var(--ink);}
+  .section-head p{margin-top:16px; color:var(--ink-soft); font-size:1.06rem; text-wrap:balance;}
+
+  .practice-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:22px;}
+  .pcard{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:32px 28px; box-shadow:var(--shadow);}
+  .pcard h3{font-size:1.16rem; color:var(--ink); margin-bottom:14px;}
+  .pcard p{color:var(--ink-soft); font-size:.99rem; max-width:44ch; text-wrap:pretty;}
+  .chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:16px;}
+  .chip{font-size:.86rem; color:var(--pine); background:var(--sage-wash); padding:.35em .85em; border-radius:100px; font-weight:500;}
+
+  /* ── english block ── */
+  .en{background:var(--pine); color:#EDF3F6; padding:88px 0;}
+  .en .kicker{color:var(--sage);}
+  .en-logo{height:52px; width:auto; display:block; margin-bottom:26px; filter:brightness(1.08);}
+  .en h2{font-size:clamp(1.7rem,3.4vw,2.4rem); color:#fff; margin-bottom:24px; letter-spacing:-.02em;}
+  .en-lead{max-width:620px; color:#C4D6E0; font-size:1.08rem; line-height:1.85;}
+  .en-lead p + p{margin-top:18px;}
+  .en-quote{
+    margin:38px 0; padding-left:22px; border-left:3px solid var(--honey);
+    font-family:"Pretendard Variable",Pretendard,sans-serif; font-size:1.2rem; line-height:1.8; color:#fff; max-width:620px;
+  }
+  .en-grid{display:grid; grid-template-columns:1fr 1fr; gap:48px; margin-top:52px; align-items:start;}
+  .en-grid h3{
+    font-family:inherit; font-size:.82rem; font-weight:700;
+    letter-spacing:.14em; text-transform:uppercase; color:var(--sage);
+    padding-bottom:14px; margin-bottom:20px; border-bottom:1px solid rgba(255,255,255,.2);
+  }
+  .issue-list{list-style:none; margin:0; padding:0; columns:2; column-gap:26px;}
+  .issue-list li{color:#DAE6EC; font-size:1rem; padding-left:16px; position:relative; margin-bottom:11px; break-inside:avoid;}
+  .issue-list li::before{content:""; position:absolute; left:0; top:.72em; width:5px; height:5px; border-radius:50%; background:var(--honey);}
+  .en-cta{margin-top:30px; display:flex; flex-wrap:wrap; gap:14px;}
+  .en .btn-ghost{color:#fff; border-color:rgba(255,255,255,.5);}
+  .en .btn-ghost:hover{background:rgba(255,255,255,.12);}
+  .en .btn-primary{background:#fff; color:var(--pine);}
+  .en .btn-primary:hover{background:#F0F4EF;}
+  .en-prof{font-size:.99rem; color:#DAE6EC; line-height:1.9;}
+  .en-prof strong{color:#fff; font-weight:600;}
+
+  /* ── record ── */
+  .record-grid{display:grid; grid-template-columns:1fr 1fr 1.3fr; gap:44px;}
+  .rcol h3{
+    font-family:inherit; font-size:.82rem; font-weight:700;
+    letter-spacing:.14em; text-transform:uppercase; color:var(--sage);
+    padding-bottom:14px; margin-bottom:20px; border-bottom:1px solid var(--line);
+  }
+  .rcol ul{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:14px;}
+  .rcol li{color:var(--ink); font-size:1rem; line-height:1.7; position:relative; padding-left:16px;}
+  .rcol li::before{content:""; position:absolute; left:0; top:.72em; width:5px; height:5px; border-radius:50%; background:var(--honey);}
+  .rcol li em{display:block; font-style:normal; font-size:.9rem; color:var(--ink-soft); margin-top:2px;}
+
+  /* ── colleague ── */
+  .colleague{padding:0 0 84px;}
+  .col-card{
+    background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+    padding:30px 34px; box-shadow:var(--shadow);
+    display:flex; flex-wrap:wrap; gap:20px; align-items:center; justify-content:space-between;
+  }
+  .col-card .who{font-family:"Pretendard Variable",Pretendard,sans-serif; font-size:1.24rem; color:var(--ink); font-weight:700;}
+  .col-card .cred{color:var(--ink-soft); font-size:.95rem; margin-top:4px;}
+  .col-card .lab{font-size:.82rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--sage); margin-bottom:10px;}
+
+  /* ── cta ── */
+  .cta-band{padding:0 0 84px;}
+  .cta-inner{
+    background:var(--card); border:1px solid var(--line); border-radius:28px;
+    padding:58px 44px; text-align:center; box-shadow:var(--shadow);
+  }
+  .cta-inner h2{font-size:clamp(1.55rem,3.1vw,2.1rem); color:var(--ink); margin-bottom:16px;}
+  .cta-inner p{color:var(--ink-soft); max-width:42ch; margin:0 auto 30px; font-size:1.05rem; text-wrap:balance;}
+  .cta-row{display:flex; flex-wrap:wrap; gap:14px; justify-content:center;}
+  .byline{max-width:var(--maxw); margin:0 auto; padding:0 24px 40px; font-size:.88rem; color:var(--ink-soft);}
+
+  /* ── footer ── */
+  footer{padding:52px 0 40px; border-top:1px solid var(--line);}
+  .foot-grid{display:flex; justify-content:space-between; flex-wrap:wrap; gap:28px;}
+  .foot-logo{height:40px; width:auto; display:block; margin-bottom:18px;}
+  .foot-meta{color:var(--ink-soft); font-size:.92rem; line-height:1.9;}
+  .foot-links{display:flex; gap:22px; font-size:.92rem; color:var(--ink-soft); flex-wrap:wrap;}
+  .foot-links a:hover{color:var(--pine);}
+  .copyright{margin-top:32px; padding-top:22px; border-top:1px solid var(--line); font-size:.86rem; color:var(--ink-soft);}
+
+  .reveal{opacity:0; transform:translateY(16px); transition:opacity .7s ease, transform .7s ease;}
+  .reveal.in{opacity:1; transform:none;}
+
+  @media (max-width:900px){
+    .intro-grid{grid-template-columns:1fr; gap:34px; justify-items:center; text-align:center;}
+    .portrait{width:240px; height:296px;}
+    .creds{align-items:flex-start; max-width:440px;}
+    .cred-item{text-align:left;}
+    .practice-grid{grid-template-columns:1fr;}
+    .record-grid{grid-template-columns:1fr; gap:36px;}
+    .en-grid{grid-template-columns:1fr; gap:38px;}
+    .letter{padding:64px 0;}
+  }
+  @media (max-width:820px){
+    .nav-links{display:none;}
+    .nav-cta .btn-ghost{display:none;}
+    .menu-btn{display:block;}
+    .nav-links.open{
+      display:flex; flex-direction:column; position:absolute; top:72px; left:0; right:0;
+      background:var(--paper); border-bottom:1px solid var(--line); padding:18px 24px; gap:18px;
+    }
+    .section,.en{padding:60px 0;}
+    .intro{padding:40px 0 52px;}
+    .letter p{font-size:1.06rem; line-height:1.95;}
+    .issue-list{columns:1;}
+    .cta-inner{padding:44px 24px;}
+    .col-card{flex-direction:column; align-items:flex-start;}
+  }
+
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none !important; transition:none !important; scroll-behavior:auto !important;}
+    .reveal{opacity:1; transform:none;}
+  }
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">본문 바로가기</a>
+
+<!-- ══════════ HEADER ══════════ -->
+<header>
+  <div class="wrap nav">
+    <a href="index.html" class="brand" aria-label="편안한 심리상담센터 홈으로">
+      <img src="data:image/png;base64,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" alt="편안한 심리상담센터" width="406" height="120" />
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html#about">센터 소개</a>
+      <a href="index.html#services">상담 분야</a>
+      <a href="therapists.html" aria-current="page">상담진</a>
+      <a href="blog.html">마음건강 정보</a>
+      <a href="faq.html">자주 묻는 질문</a>
+      <a href="index.html#visit">오시는 길</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="nav-tel" href="tel:010-5799-1312">010-5799-1312</a>
+      <a class="btn btn-primary" href="https://m.place.naver.com/place/1544940439/ticket" target="_blank" rel="noopener">네이버 예약</a>
+      <button class="menu-btn" id="menuBtn" aria-label="메뉴 열기" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ══════════ INTRO ══════════ -->
+<section class="intro">
+  <div class="wrap">
+    <nav class="crumb" aria-label="현재 위치">
+      <a href="index.html">홈</a><span>/</span><a href="therapists.html">상담진 소개</a><span>/</span>이승민 원장
+    </nav>
+
+    <div class="intro-grid">
+      <div class="portrait">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6" stroke-linecap="round"/></svg>
+        사진 영역<br>(이미지로 교체하거나 삭제)
+      </div>
+
+      <div>
+        <span class="eyebrow">상담사 소개</span>
+        <h1>이승민<span class="sm">원장</span></h1>
+
+        <div class="creds">
+          <div class="cred-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <!-- [확인] 상담심리사 1급 / 2급 여부를 명시하는 것이 정확합니다 -->
+            <span>한국상담심리학회 상담심리사</span>
+          </div>
+          <div class="cred-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <span>고려대학교 임상 및 상담심리학 석사</span>
+          </div>
+          <div class="cred-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <span>캐나다 McGill University 학사</span>
+          </div>
+        </div>
+
+        <div class="langbar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z"/></svg>
+          한국어 · English 상담 가능
+        </div>
+
+        <p class="intro-note">절충적 접근을 기반으로 하되 정신역동적 심리치료에 무게를 둡니다. 대학 학생상담센터와 기업 상담 현장에서 대학생과 성인 내담자를 만나왔으며, 또한 유학생·외국인 상담 경험을 갖추고 있습니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ LETTER ══════════ -->
+<section class="letter">
+  <div class="wrap">
+
+    <div class="letter-inner">
+      <div class="kicker reveal">인사말</div>
+      <h2 class="reveal">여기까지 오신 것만으로 이미 한 걸음 하신 겁니다</h2>
+
+      <p class="reveal">삶에서 변화를 위해 문을 두드리는 일, 도움을 구하는 일은 결코 쉽지 않습니다. 그래서 저희는 상담자를 찾아 여기까지 오신 그 걸음에 먼저 박수를 보냅니다.</p>
+
+      <p class="reveal">저는 절충적 접근으로 상담하지만, 그중에서도 정신역동적 심리치료에 무게를 두고 있습니다. 각 개인마다 고유성을 중시하며, 각 내담자에게 가장 도움이 될 수 있는 방향으로 고민하며 도움을 드리고 있습니다.</p>
+
+      <p class="reveal">살다 보면 문제에 압도되어 혼란 속에서 길을 잃기도 하고, 비슷한 패턴을 삶에서 반복하게 되기도 합니다. 전문가와 함께 작업하며 자기 자신을 깊이 이해하고 내면의 힘을 찾아가는 과정을 함께 하고 있습니다.</p>
+
+      <p class="reveal">무엇보다 관계를 소중하게 여깁니다. 누구든 편안하고 안전하게 마음을 열고 이야기할 수 있는 자리를 만들기 위해 노력합니다.</p>
+
+      <p class="pull reveal">“We value and prioritize the interpersonal relationship with clients, so we work hard to give a comfortable and safe place in which anyone can talk openly.”</p>
+
+      <p class="sign reveal">이승민 드림</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ PRACTICE ══════════ -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="kicker">상담 방식</div>
+      <h2>어떻게 상담하나요</h2>
+      <p>반복되는 패턴을 알아차리고, 그 아래에 있는 자기 자신을 함께 들여다봅니다.</p>
+    </div>
+
+    <div class="practice-grid">
+      <div class="pcard reveal">
+        <h3>기반이 되는 접근</h3>
+        <p>상담에서는 다양한 이론이 존재합니다. 또, 다양한 이론에 기반된 기법들이 있습니다. 내담자들마다 각자 다양하기에 그 다양성을 존중하고 각 내담자에게 맞는 이론과 기법을 고려합니다. 그래서 저는 정신역동적 접근을 기반으로 한 절충적 상담을 진행하고 있습니다.</p>
+        <div class="chips"><span class="chip">정신역동적 접근</span><span class="chip">절충적 상담</span></div>
+      </div>
+
+      <div class="pcard reveal">
+        <h3>자주 다루는 주제</h3>
+        <p>우울, 불안, 관계의 어려움, 트라우마, 스트레스, 적응 문제, 진로에 대한 불확실감 등을 다룹니다.</p>
+        <div class="chips">
+          <span class="chip">우울</span><span class="chip">불안</span><span class="chip">관계의 어려움</span>
+          <span class="chip">트라우마</span><span class="chip">스트레스</span><span class="chip">적응 문제</span>
+          <span class="chip">진로 고민</span>
+        </div>
+      </div>
+
+      <div class="pcard reveal">
+        <h3>만나는 분들</h3>
+        <p>성인, 청소년, 대학생 상담과 커플상담을 진행합니다. 또한 외국인과 유학생 상담도 진행하고 있습니다.</p>
+        <div class="chips">
+          <span class="chip">성인</span><span class="chip">청소년</span><span class="chip">대학생</span>
+          <span class="chip">커플상담</span><span class="chip">유학생·외국인</span><span class="chip">영어 상담</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ ENGLISH ══════════ -->
+<section class="en" id="english" lang="en">
+  <div class="wrap">
+    <img class="en-logo reveal" src="data:image/png;base64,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" alt="Comfortable Counseling Center" width="404" height="96" />
+    <div class="kicker reveal">Counseling in English</div>
+    <!-- [확인] 센터 소재지가 수원(광교)이므로 "in Seoul" 대신 "in Korea"로 두었습니다.
+         서울 검색 노출을 노리신다면 "in Seoul" 로 되돌리셔도 되지만, 사실과 다른 표기는 신뢰에 불리합니다. -->
+    <h2 class="reveal">Therapy in English, in Korea</h2>
+
+    <div class="en-lead reveal">
+      <p>Our center is run by licensed therapists from accredited psychology programs in counseling and clinical psychology, certified by the Korean Psychology Association. We warmly welcome both Korean and English speakers, including foreigners and returnees.</p>
+      <p>Living abroad and adapting to a new place can be a difficult process. We are here to help English-speaking foreigners living in Korea.</p>
+    </div>
+    <blockquote class="en-quote reveal">“We value and prioritize the interpersonal relationship with clients, so we work hard to give a comfortable and safe place in which anyone can talk openly.”</blockquote>
+
+    <div class="en-grid">
+      <div class="reveal">
+        <h3>Issues we work with</h3>
+        <ul class="issue-list">
+          <li>Emotional instability</li>
+          <li>Disordered eating</li>
+          <li>Anxiety</li>
+          <li>Feeling overwhelmed</li>
+          <li>Procrastination</li>
+          <li>Relationship difficulties</li>
+          <li>Trauma</li>
+          <li>Stress</li>
+          <li>Adjustment issues</li>
+          <li>Career uncertainty</li>
+        </ul>
+        <div class="en-cta">
+          <a class="btn btn-primary" href="https://m.place.naver.com/place/1544940439/ticket" target="_blank" rel="noopener">Book an appointment</a>
+          <a class="btn btn-ghost" href="tel:010-5799-1312">Call or text · 010-5799-1312</a>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <h3>Counselor profile</h3>
+        <div class="en-prof">
+          <p><strong>Lee Seung Min</strong> — Licensed Counseling Psychologist</p>
+          <p style="margin-top:14px;"><strong>Education</strong><br>
+            BSc, McGill University (Canada)<br>
+            MA in Counseling &amp; Clinical Psychology, Korea University</p>
+          <p style="margin-top:14px;"><strong>Certification</strong><br>
+            Counseling License, Korean Counseling Psychological Association</p>
+          <p style="margin-top:14px;"><strong>Approach</strong><br>
+            Eclectic counseling, with an emphasis on psychodynamic psychotherapy. We work together to notice the patterns that repeat in life, to understand yourself more deeply, and to find your inner strength.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ RECORD ══════════ -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="kicker">자격 · 학력 · 경력</div>
+      <h2>걸어온 길</h2>
+    </div>
+
+    <div class="record-grid">
+      <div class="rcol reveal">
+        <h3>자격</h3>
+        <ul>
+          <li>한국상담심리학회 상담심리사<em>한국심리학회 산하</em></li>
+        </ul>
+      </div>
+
+      <div class="rcol reveal">
+        <h3>학력</h3>
+        <ul>
+          <li>고려대학교 졸업<em>석사 · 임상 및 상담심리학</em></li>
+          <li>McGill University 졸업<em>학사 · 캐나다</em></li>
+        </ul>
+      </div>
+
+      <div class="rcol reveal">
+        <h3>경력</h3>
+        <ul>
+          <li>이해와 공감 심리상담센터</li>
+          <li>서울대학교 대학생활문화원 학생상담센터 특별상담사<em>외국인·유학생 상담</em></li>
+          <li>경희대학교 국제캠퍼스 학생상담센터 전임상담사</li>
+          <li>광주여자대학교 학생상담센터 특별상담사</li>
+          <li>건국대학교 학생상담센터</li>
+          <li>한신상담센터</li>
+          <li>킹덤아동청소년상담센터 심리상담사</li>
+          <li>한음한방의원 심리상담사</li>
+          <li>GE Korea 인사부 조직개발팀 코디네이터</li>
+          <li>고려대학교 학생상담센터 상담수련</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ COLLEAGUE ══════════ -->
+<section class="colleague">
+  <div class="wrap">
+    <div class="col-card reveal">
+      <div>
+        <div class="lab">함께하는 상담자</div>
+        <div class="who">이혜영 원장</div>
+        <div class="cred">임상심리전문가 · 정신건강임상심리사 1급</div>
+      </div>
+      <a class="btn btn-ghost" href="therapist-lee-hyeyoung.html">소개 보기</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ CTA ══════════ -->
+<section class="cta-band">
+  <div class="wrap">
+    <div class="cta-inner reveal">
+      <h2>궁금한 점이 있으시다면</h2>
+      <p>상담을 시작하기 전에 물어보고 싶은 것이 있다면 편하게 연락 주세요. 자주 묻는 질문에서 먼저 확인하실 수도 있습니다.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://m.place.naver.com/place/1544940439/ticket" target="_blank" rel="noopener">네이버 예약하기</a>
+        <a class="btn btn-ghost" href="faq.html">자주 묻는 질문 보기</a>
+        <a class="btn btn-ghost" href="tel:010-5799-1312">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          전화 · 문자
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="byline">최종 수정일 <time datetime="2026-07-28">2026년 7월 28일</time></div>
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <img class="foot-logo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAUUAAABgCAMAAAC9vJBeAAAAP1BMVEUAAAAEkdNzbGj9yUFua2kCmN9xamYEj9FwamYEj9EAebsAfvcA/v/+6Fr+6xUAp6wAAAAAAAAAAAAAAAAAAAABa/rvAAAAEHRSTlMA+vb8DReeoFZfBAMBEQkDddVquwAACsNJREFUeNrtnIt2rCoMhhkH8Mbl/d/2KHJJICAzu6cdbVlr79WOovL5k4SEKWMdTTExPh6jYF9+8tFWNj8ej5ndvNmHa2Ib7zkREU7uvrqDuGO0N2a4+FE+RiY6kIwPz2SpiTVvnvsGXt2Zogfz6BrlIyAnKdrtEoJW7wZe/FHsosgKUpDi8kexg6L3I0KpP4pvUxTewo7QTf1RfJGisoQf+SUURY3iIrbflVjWToqK5HUPikJVNdikaD2D/b+1k6K9K8VdTivRgCtVj5LidljMju44C+R4SYpq52zXyGu5F8U1hNRlm/cpuMd3rKS4uHVeaGi91/LRSYtJ0LfQYhViAiEKikvebVTxGElRHC2S97/fRYvi0WhbZDLC3wOpZCkTxnVVVYpirOv9F1DMFOcpWkrAY8glFBTV2nxR4vYUR4riQncKq+Ccom3eY7wFRTY2RpiL6KC4Vvr4UDqnKFqm1y1j3qDIt/bWoZcveBw4u91aHeNYmD+HCUpxFiJZTg8hicwK26HFdHxe9i7qpYFy2N7sxvupNroJAaBEJ7rs6xKSYjhnXJCX96vjeHKMypdOuzimLmdSlFJyxl86xP0huk1STqZ2oNXTHT8C5jENfIwDEi77vzVMMSl0G//KlhX8DimO89bEKz764XrQuVrHYAoj4cPW3A8TaDwe4kQ3zqatjzwAZ/349vnei+e9OHN3Cj1Rt+Oy4Um2NYVHZ7fmf1yBiRLZChBbvqRNTBHpK15io5Q8fxYvRrKkGieAx1Pkx4ex7RhyirHbccixOE6Kbf9MDoBiupk/wMFZ+HaAYhSgTT96iotdV1ahuHZQPFy3YGjRIsB0LimSlQM/gjbFqaDIUrfj5EOLU5tiullGcXiPolq2FfWJFlWT4nFWALXbgGQTnD8qKZK+mg+RAaDI5QlF361F0ZnRTItDlO1Q1aJEM3qxHtOobJrcy57wUjgaIuziuqTfLU3RJlCHfEE5bO2k6OlMmGI+4QmK09EtUXTOdQpokWSD3403SweQYlE7nmRl2LsAD7sdsrvBH2s+WmQ+2pIzegEU3e2EalMkKrZhjvHMu8Q5aEiKsBtkNwFdM3dUol7eLO7OZCgpxnkfKW5uOGEa0Y+iWNk4imtfvBja6mosyRJuGlftGT1SEHmyRP1aDN1YojjIPTJBFJP5DEFSMAPRANJaNJyHJ2ksLGYy6u5cu2w0tjb7DwV0y8lh48yY70JGOnKAGLspJvcBXJHMKZpk8SbGA+7kyU9ndHsd/Xh/HY02R6TSzS7yRyXSGdeQNy6kOEFPgGZ0aLKkmLq5AzRFv8KTye9yHjpNJMW4dHHRo3uS1hr3MY//ktNZrRWLYmRMCNw3XEdvC8BFsNp8To4x+ehGpAOPJolNezidaZkfuGSIwGGneryYPP0JRTozRuYXRZ5fVAsq0sw1E3CajQji8GONUfNJ1O1/lIfMZPQpKf7xmpqSDtPB+Fa6KJ5laUmKJZSRtXPdaf9O4YrPKcYY2GNUFYqSoxUg9908xhTpFPTjxOUcs59YPV4EdvOkYiBcrn8u6y4qr7uk3Q40RVUspoU/4YxihBic55BpUaIcCw/WDSx2pqQdCf11Eh2PMUzOXtbtYpwmzJXy6OayEWXUTdYA7Wn1SuEXtl3ddtUAIcRjjDKnmE6FFAF71w3FN3DV4/IO3vvCbt6MNiKdLOpuVVqVsFQ9enUQxHqsEzt3mMB4fWGdFCcAcfcEHPhoqEUQevhJK1O3acKxNo/uncXZz0G8zcIVqlpEaxe21po92WGyHu7Udu+NcLGimF3tb1X99WjnOTnL5pFknOdgUOpnB8dZigp5tmLhIPEKtQjZE+vowJ0jit+5T8cHPgwU9Xu8C5kl44zVQhYYGfMYVEJRU7mOyZ/rrssD/0KLE7WO/k6KriBol3xfwZkWnVfd082xOWuWki++MhJDliHNWhBQS5DO8ElxeMFh4tRbQ1o8TGW8neSvUJxPNnZSEU13KUqBRXbVSB/JaNzSBEbuNsuMZamzLOtb5guPfylBLkNMM6FQMl6vSRGpzruX2ijJPZ1op2ezi6V2NdKeuqCYfy69IYsqzvrILJ1NUPSGgklgP4NBzju1KQoGNzC1v3yxbxhDm8bOv6kh8q1qbodti/pBC8/A4MJxyIKzEdJ/vk/AYUBTOmR40gURRZ8Jygws1PYh15YWXQkQf1AXbXFs/6BtQssu7W9p5KFaenZvo2KGFWUjOJrGEolxQjNcFhQlXUh0d5uKSIca45h9i0eJeoWzkN4uTKvOdliNAsfw7e8XZMsGJDhORd2oRsDB2g7NaIlSQg2KKbDk2R6BGsXgk/G3eFR7i4qoWT1iOs+wmn1y+ZyizwdmAQ6IghEqpDdsMrNQE9dd+ADulh/GJf2qFl/4Fk+Mgsbu3SHqna+3hFANRH6yHvllWvQhO5UGj0iy+qu3BD5wxOWKrnhRgMroKZmUqunZ0oADm1c2N/GyHD2dUowZMKKKyLDNlMidxMDQaw/5ngtTDMl/uRl275QrOz6w4FL6VcphICr37oKTzIJJD26I7rv60q5GkQ9FXrtGUWblebIX57IWShbRev1216KYY6yOajdzhqjYgKoNSUrmZm9C+Uf24ka/D6XoUizSFzwboyrhh14TLzIbwTqkfVT46LTXXSfOWe/tPp4iHghvbRCtnZirhrcu2PuaaNcNKKqPohifuLEltjVOcjNoECyndXxE63330TTFbZhiCY3+ilaiKNQaz11sD8WRgR5L8RK0YddpRle1+Mi/Dt6iODZyQjTF7C9FrK2H+nSI20vXGsoRlk9n0BaKjEWbHlLr0SLuAhdK5UN9etPsuTXwxNXvBFDpRVvZszNWV4+qVgLHYs4e6tO1+DwaOaNzjGWWoUax/pc6qhRj9sMwXTzUpzf/wE8dXvzSGOZSr8nkre5/bftrhwY+lDGXgvh8mjh/ln6KdeGu9Xh0bH95EzyUvpgUAUb7imGsbWYc639iSInWSzLwma5iGZ/wkSOZufZlM8rMjTTx1vKIvHyYz09qflwJo4loys079eilPHk+y782Lv+kXuzF1BgmNeld6ba+cvJp9Pq8ohSNod/9Iixuoi6vbSEnUFuWM4gi6yHCFtprKjFFjFiNP7OMuixEHWPcHw4u9IUhFtPopzCWEC+V1Ckw7sbyJzDih9BXg2gKjD+hxE94k1+rRhNDxx+bDuyS7fljcjR6Y3YPiAVG853W/XkXiJl1/y45apYL8YreuRZ+e+v4/0/mXIhPdmUpMnpA+n8MHw0LBYsrB9vnGJ/s/1sSGlZO5utDPOZXMSr9jTr80WX8146O4mi+2N4fZdLnXSFSs/qr9eheiSZvc2XnnM008yREsovnS8aoacXfwSK2o+AU9+h/DEI0tWYOlzd3o6hJjsc49fsqr176hkKsyjFUNl/PVYTdS7pyWXO5/U1dWjSk6QIlYtO7TtsrUPWJHJyXvqcUNatyTMV2o4/zaHxOXjpGNvWL3cY105NQV4eOcwY6TtgkKtNYKn/P4ujD3Uyfjnwx+az//ZtmrXndhtHZS/8WjrqDyOuN6d/CEKjlqxka9suaacYpb8tQs1/ZvgakfzHmVyI04f9/VOE/LSLvAdKcBNAnIjQ4kvzt7VWSAZ35Q5imtu5ZlCQrmFIRf41IcjGwdCEjav1LlPcf8vaCtLLmLRkAAAAASUVORK5CYII=" alt="편안한 심리상담센터" width="325" height="96" />
+      <div class="foot-meta">
+        경기도 수원시 영통구 도청로18번길 26<br>힐스테이트광교중앙역 312호<br>
+        전화·문자 010-5799-1312<br>
+        사업자등록번호 633-06-02154
+      </div>
+    </div>
+    <div class="foot-links">
+      <a href="index.html#about">센터 소개</a>
+      <a href="therapists.html">상담진 소개</a>
+      <a href="blog.html">마음건강 정보</a>
+      <a href="faq.html">자주 묻는 질문</a>
+      <a href="index.html#visit">오시는 길</a>
+      <a href="https://blog.naver.com/comfortpsy" target="_blank" rel="noopener">네이버 블로그</a>
+    </div>
+  </div>
+  <div class="wrap copyright">© 2026 편안한 심리상담센터. All rights reserved.</div>
+</footer>
+
+</main>
+
+<script>
+  const menuBtn = document.getElementById('menuBtn');
+  const navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', () => {
+    const open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+  }));
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+
+<!-- ══════════════════════════════════════════════════════════
+     Person 구조화 데이터 (JSON-LD)
+     자격/학력/경력을 수정하면 여기도 동일하게 수정하세요.
+     검증: https://validator.schema.org
+     ══════════════════════════════════════════════════════════ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfilePage",
+      "@id": "https://comfortpsy.com/therapist-lee-seungmin.html",
+      "url": "https://comfortpsy.com/therapist-lee-seungmin.html",
+      "name": "상담사 소개 — 이승민 원장",
+      "inLanguage": ["ko-KR", "en"],
+      "dateModified": "2026-07-28",
+      "mainEntity": { "@id": "https://comfortpsy.com/therapist-lee-seungmin.html#leeseungmin" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://comfortpsy.com/therapist-lee-seungmin.html#leeseungmin",
+      "name": "이승민",
+      "alternateName": "Lee Seung Min",
+      "jobTitle": "상담심리사",
+      "description": "한국상담심리학회 상담심리사입니다. 정신역동적 접근을 기반으로 한 절충적 상담을 진행하며, 성인·청소년·대학생 상담과 커플상담을 제공합니다. 한국어와 영어로 상담이 가능하며, 한국에 거주하는 외국인과 유학생 상담 경험을 갖추고 있습니다.",
+      "url": "https://comfortpsy.com/therapist-lee-seungmin.html",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "편안한 심리상담센터",
+        "url": "https://comfortpsy.com/"
+      },
+      "colleague": { "@id": "https://comfortpsy.com/therapist-lee-hyeyoung.html#leehyeyoung" },
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "professional certification",
+          "name": "상담심리사",
+          "recognizedBy": { "@type": "Organization", "name": "한국상담심리학회" }
+        }
+      ],
+      "alumniOf": [
+        { "@type": "CollegeOrUniversity", "name": "고려대학교" },
+        { "@type": "CollegeOrUniversity", "name": "McGill University" }
+      ],
+      "knowsAbout": [
+        "정신역동적 심리치료",
+        "절충적 상담",
+        "우울",
+        "불안",
+        "관계의 어려움",
+        "트라우마",
+        "스트레스",
+        "적응 문제",
+        "진로 고민",
+        "커플상담",
+        "청소년 상담",
+        "유학생 상담",
+        "외국인 상담",
+        "English counseling in Korea"
+      ],
+      "knowsLanguage": [
+        { "@type": "Language", "name": "한국어", "alternateName": "ko" },
+        { "@type": "Language", "name": "English", "alternateName": "en" }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://comfortpsy.com/" },
+        { "@type": "ListItem", "position": 2, "name": "상담진 소개", "item": "https://comfortpsy.com/therapists.html" },
+        { "@type": "ListItem", "position": 3, "name": "이승민 원장", "item": "https://comfortpsy.com/therapist-lee-seungmin.html" }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
