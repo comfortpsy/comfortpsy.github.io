@@ -144,7 +144,24 @@
   .group-label h2{font-size:1.5rem; color:var(--pine);}
   .group-label .count{font-size:.85rem; color:var(--sage); font-weight:600; letter-spacing:.04em;}
 
-  .qa{padding:34px 0; border-bottom:1px solid var(--line);}
+  .qa{padding:34px 0; border-bottom:1px solid var(--line);
+    /* 상단 고정 메뉴에 가려지지 않도록 여백 확보 */
+    scroll-margin-top:100px;}
+  .faq-group{scroll-margin-top:100px;}
+
+  /* 링크로 이동해 온 질문을 잠시 강조 */
+  .qa:target{
+    background:var(--sage-wash);
+    border-radius:14px;
+    padding-left:22px; padding-right:22px;
+    margin-left:-22px; margin-right:-22px;
+    animation:spotlight 2.4s ease-out 1;
+  }
+  @keyframes spotlight{
+    0%{background:var(--sage-tint);}
+    70%{background:var(--sage-tint);}
+    100%{background:transparent;}
+  }
   .qa:last-child{border-bottom:0;}
   .qa h3{
     font-size:1.32rem; color:var(--ink); margin-bottom:20px;
@@ -214,7 +231,7 @@
     }
     .toc ol{grid-template-columns:1fr;}
     .pagehead{padding:44px 0 32px;}
-    .qa{padding:28px 0;}
+    .qa{padding:28px 0; scroll-margin-top:84px;}
     .lead,.qa .more{padding-left:14px;}
     .cta-inner{padding:44px 24px;}
   }
@@ -244,6 +261,7 @@
 
   @media (prefers-reduced-motion:reduce){
     *{animation:none !important; transition:none !important; scroll-behavior:auto !important;}
+    .qa:target{background:var(--sage-wash);}
   }
 </style>
 </head>
