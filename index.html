@@ -1,28 +1,27 @@
 <!DOCTYPE html>
 <!--
-  ────────────────────────────────────────────────────────────
-  바꿔 넣어야 할 곳 (검색해서 교체하세요)
-  ────────────────────────────────────────────────────────────
-  · 편안한 심리상담센터   →  실제 센터명
-  · 010-5799-1312          →  실제 전화번호 (href의 tel: 도 함께 수정)
-  · 경기도 수원시 영통구 도청로18번길 26, 힐스테이트광교중앙역 312호  →  실제 주소
-  · 상담사 이름/약력/자격  →  실제 정보
-  · 하단 사업자 정보       →  실제 정보
-  · 지도 영역             →  네이버/카카오 지도 임베드 코드로 교체
-  ────────────────────────────────────────────────────────────
+  편안한 심리상담센터 · comfortpsy.com
+  로고와 프로필 사진은 이 파일 안에 내장되어 있습니다(별도 이미지 파일 불필요).
+  구조화 데이터(JSON-LD)는 파일 맨 아래에 있으며, 본문을 고치면 함께 맞춰주세요.
 -->
 <html lang="ko">
 <head>
+<!-- ★★★ 구글 서치 콘솔 인증 태그 ★★★
+     아래 줄의 CONTENT_값을 지금 홈페이지에 들어 있는 실제 값으로 바꾸세요.
+     확인 방법: comfortpsy.com 접속 → 우클릭 → 페이지 소스 보기 →
+     google-site-verification 검색 → content="..." 안의 값을 복사
+     이 태그가 빠지면 서치 콘솔 인증이 풀릴 수 있습니다. -->
 <meta name="google-site-verification" content="fe7b6ld6PfAP-hRWGu4-ofs6Y_yHkyO7G_N8E6yJ-54" />
+
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>편안한 심리상담센터 — 있는 그대로의 마음에서, 변화는 시작됩니다</title>
-<meta name="description" content="임상심리전문가와 상담심리사가 함께하는 심리상담센터입니다. 수용전념치료(ACT), 인지행동치료, 정신역동적 심리치료를 기반으로 개인상담과 심리평가를 제공하며, 영어 상담도 가능합니다." />
+<title>편안한 심리상담센터 | 수원 광교 심리상담 · 심리검사</title>
+<meta name="description" content="수원 광교의 심리상담센터입니다. 임상심리전문가와 상담심리사가 수용전념치료(ACT), 인지행동치료, 정신역동적 심리치료를 기반으로 개인상담과 심리검사를 제공하며, 영어 상담도 가능합니다." />
 <link rel="canonical" href="https://comfortpsy.com/" />
 
 <meta property="og:type" content="website" />
 <meta property="og:title" content="편안한 심리상담센터" />
-<meta property="og:description" content="있는 그대로의 마음에서, 변화는 시작됩니다." />
+<meta property="og:description" content="나를 이해하는 일에서, 변화는 시작됩니다." />
 <meta property="og:url" content="https://comfortpsy.com/" />
 <meta property="og:locale" content="ko_KR" />
 
@@ -623,10 +622,16 @@
         },
         "result": { "@type": "Reservation", "name": "심리상담 예약" }
       },
-      "availableLanguage": [
+      "knowsLanguage": [
         { "@type": "Language", "name": "한국어", "alternateName": "ko" },
         { "@type": "Language", "name": "English", "alternateName": "en" }
       ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+82-10-5799-1312",
+        "availableLanguage": ["ko", "en"]
+      },
       "employee": [
         { "@id": "https://comfortpsy.com/therapist-lee-hyeyoung.html#leehyeyoung" },
         { "@id": "https://comfortpsy.com/therapist-lee-seungmin.html#leeseungmin" }
